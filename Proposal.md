@@ -103,18 +103,26 @@ Schedule will be reflected into Github issues as tasks, for project management. 
 
 This visual page should show a player's stats over all their games. It can include various stats for the player, like number of games played and total points earned. It can be presented in a way which allows the player to compare how they do against the rest of the playerbase. Some features related to match-specific trends over time might require an additional database to record the data for, and as such may not be viable in the scope of the class project.
 
+
+
 ### Per-player match review example
 
 ![Player scoreboard/stats](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-38%20per-player%20match.pdf.png)
 
 This visualization is intended to mimic real-life laser tag scorecards, showing a list of hits for the player as well as some stats in the match. It is in a text format, but can have some graphs and additional visuals to enhance the stats shown.
+
+
 ![Player scoreboard w/ visualizations](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-32%20per-player%20match.pdf.png)
 
 This is an example of the player selecting a hit and seeing more information about said hit. The hit geometry would require tracking positions of lasers in a given hit, but could be a cool visual to see how a player tagged another player. The match timeline is a condensed form of the global match timeline, intended to show events around the given tag time, including adjacent hits and tags by the player, and in grey, events not involving the player.
 
+
+
 ### global match review example
 
 ![Match timeline](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-47-37%20per-match.png)
-The match timeline shows all the events that occurred over the course of a match, with accompanying graphs showing various trends over time. Upon selecting an event, the user can see data about that event similar to the player scoreboard selection, except this shows data not specific for the player. Colors can be used to differentiate between players or teams.
+The match timeline shows all the events that occurred over the course of a match, with accompanying graphs showing various trends over time. Upon selecting an event, the user can see data about that event similar to the player scoreboard selection, except this shows data not specific for the player. Colors can be used to differentiate between players / teams.
+
+
 ![Match leaderboard](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-47-30%20per-match.png)
 The match leaderboard would show an overall leaderboard of all players in a match. This leaderboard is able to be sorted by the various attributes shown, and mimics the leaderboard accessible during gameplay. Stats and visualizations to the right of the leaderboard can be added to give data for the whole match.
