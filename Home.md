@@ -4,6 +4,6 @@ LaserVis is a plugin for Unreal Engine, designed for Quantonium's The Laser Game
 
 This plugin is being developed as a component of a course project. Plugin developed by Andy Herbert.
 
-Access: Public, under open source license
-Last modified: see Github
-Contact: Andy Herbert, andy@quanotnium.net
+`Access: Public, under open source license`
+`Last modified: see Github`
+`Contact: Andy Herbert, andy@quanotnium.net`
