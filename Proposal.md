@@ -70,7 +70,7 @@ applied to other projects without redesigning the API
 
 ## Planned Schedule
 
-Schedule will be reflected into Github issues as tasks, for project management. A project board is available for viewing here.
+Schedule will be reflected into Github issues as tasks, for project management. A project board is available for viewing here. Planned schedule is ideal, and based on factors outside the control of the developer, like other classwork.
 
 * Planning: identify planned visualizations
   * refine current design examples (below)
