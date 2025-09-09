@@ -67,4 +67,10 @@ applied to other projects without redesigning the API
 * Data collection policies as needed, if uploading game data to a server is warranted
 
 
-Visualization Design
+## Visualization Design
+
+### Player global example
+
+### Per-player match review example
+
+### global match review example
