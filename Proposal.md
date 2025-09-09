@@ -76,7 +76,7 @@ applied to other projects without redesigning the API
 ### Per-player match review example
 
 ![Player scoreboard w/ visualizations](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-32%20per-player%20match.pdf.png)
-![Player scoreboard/stats](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot 2025-09-09%20at%2016-48-38%02per-player%20match.pdf.png)
+![Player scoreboard/stats](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-38%02per-player%20match.pdf.png)
 
 ### global match review example
 
