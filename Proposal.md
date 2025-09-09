@@ -75,10 +75,10 @@ applied to other projects without redesigning the API
 
 ### Per-player match review example
 
-![alt](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot 2025-09-09 at 16-48-32 per-player match.pdf.png)
-![alt](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot 2025-09-09 at 16-48-32 per-player match.pdf.png)
+![alt](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-32%20per-player%20match.pdf.png)
+![alt](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-32%20per-player%20match.pdf.png)
 
 ### global match review example
 
-![alt](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot 2025-09-09 at 16-47-37 per-match.png)
-![alt](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot 2025-09-09 at 16-47-30 per-match.png)
+![alt](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-47-37%20per-match.png)
+![alt](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-47-30%20per-match.png)
