@@ -37,6 +37,8 @@ The following data is/can be provided to the visuals:
   * global num shots, hits
   * num matches played
   * total distance
+
+Data is collected from in-game stats, and potentially via the Steam API for global player stats.
  
 ## Data Processing
 
@@ -66,6 +68,32 @@ applied to other projects without redesigning the API
 * showcasing the visualization interface in-game (or during gameplay, i.e. through the Steam UI)
 * Data collection policies as needed, if uploading game data to a server is warranted
 
+## Planned Schedule
+
+Schedule will be reflected into Github issues as tasks, for project management. A project board is available for viewing here.
+
+* Planning: identify planned visualizations
+  * refine current design examples (below)
+  * Create initial UE plugin
+  * 1-2 weeks, after discussion with TAs
+* Data extraction
+  * Update in-game data systems to collect additional data as needed
+  * Implement serialization of data into text format
+  * 2-3 weeks
+* Visualizations initial draft
+  * Implement web-side data processing/upload
+  * Develop proof-of-concept test visuals
+  * 1-3 weeks
+* Visualizations, API refinement
+  * Optimize data collection and exporting if necessary
+  * Improve initial visuals
+  * Develop new visuals based on the structuring from the initial visuals
+  * 2-4 weeks
+* Refinement, publishing setup
+  * Implement interactions into visuals
+  * Final draft of visuals for class project
+  * Update wiki for API documentation
+  * 2-4+ weeks, work may continue past class deadline
 
 ## Visualization Design
 
