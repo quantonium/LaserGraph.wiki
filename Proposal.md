@@ -77,9 +77,11 @@ This visual page should show a player's stats over all their games. It can inclu
 
 ### Per-player match review example
 
-![Player scoreboard/stats](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-38%02per-player%20match.pdf.png)
+![Player scoreboard/stats](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-38%20per-player%20match.pdf.png)
+
 This visualization is intended to mimic real-life laser tag scorecards, showing a list of hits for the player as well as some stats in the match. It is in a text format, but can have some graphs and additional visuals to enhance the stats shown.
 ![Player scoreboard w/ visualizations](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-32%20per-player%20match.pdf.png)
+
 This is an example of the player selecting a hit and seeing more information about said hit. The hit geometry would require tracking positions of lasers in a given hit, but could be a cool visual to see how a player tagged another player. The match timeline is a condensed form of the global match timeline, intended to show events around the given tag time, including adjacent hits and tags by the player, and in grey, events not involving the player.
 
 ### global match review example
