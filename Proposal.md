@@ -73,6 +73,8 @@ applied to other projects without redesigning the API
 
 ![per player global example](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-47-02%20Board.pdf.png)
 
+This visual page should show a player's stats over all their games
+
 ### Per-player match review example
 
 ![Player scoreboard w/ visualizations](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-48-32%20per-player%20match.pdf.png)
