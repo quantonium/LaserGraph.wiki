@@ -3,7 +3,7 @@
 The Laser Games: https://store.steampowered.com/app/3152120/The_Laser_Games/
 
 An important aspect of the game is communicating player statistics to users. Currently, there are only basic visuals, mainly tables, to show the results of the player. An additional in-map visual was developed last semester to show player positional data, 
-visualizing data in 3D space, for th other visualization class.
+visualizing data in 3D space, for the other visualization class.
 
 This project proposes some UI visualization to show player generated data in The Laser Games. There is no set type of visualization yet for what the visualization will look like. 
 Depending on the requirements of the class project, the visualization could either consist of multiple different small visualizations to showcase different aspects of the player's 
