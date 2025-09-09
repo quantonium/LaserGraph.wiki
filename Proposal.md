@@ -115,6 +115,6 @@ This is an example of the player selecting a hit and seeing more information abo
 ### global match review example
 
 ![Match timeline](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-47-37%20per-match.png)
-The match timeline shows all the events that occurred over the course of a match, with accompanying graphs showing various trends over time. Upon selecting an event, the user can see data about that event similar to the player scoreboard selection, except this shows data not specific for the player.
+The match timeline shows all the events that occurred over the course of a match, with accompanying graphs showing various trends over time. Upon selecting an event, the user can see data about that event similar to the player scoreboard selection, except this shows data not specific for the player. Colors can be used to differentiate between players or teams.
 ![Match leaderboard](https://raw.githubusercontent.com/quantonium/LaserVis/master/wiki-assets/proposal/images/Screenshot%202025-09-09%20at%2016-47-30%20per-match.png)
 The match leaderboard would show an overall leaderboard of all players in a match. This leaderboard is able to be sorted by the various attributes shown, and mimics the leaderboard accessible during gameplay. Stats and visualizations to the right of the leaderboard can be added to give data for the whole match.
