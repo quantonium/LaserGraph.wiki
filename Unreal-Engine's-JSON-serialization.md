@@ -51,7 +51,7 @@ FString UGameTypeDataComponentBase::GetMatchDataJSON()
 }
 ```
 
-In the code snippet above, we create a root `FJsonObjectWrapper`, which is a blueprint-compatible wrapper containing the `FJsonObject` we store data to. We then converte the `matchData` struct into an `FJsonObject` struct with the `FJsonObjectConverter::UStructToJsonObject` function. Then, we store the JSON object into the root via `JsonObject->SetObjectField`, and return the JSON struct in string format. The output will look something like this (with formatting applied):
+In the code snippet above, we create a root `FJsonObjectWrapper`, which is a blueprint-compatible wrapper containing the `FJsonObject` we store data to. We then convert the `matchData` struct into an `FJsonObject` struct with the `FJsonObjectConverter::UStructToJsonObject` function. Then, we store the JSON object into the root via `JsonObject->SetObjectField`, and return the JSON struct in string format. The output will look something like this (with formatting applied):
 
 ```
 {
@@ -64,3 +64,18 @@ In the code snippet above, we create a root `FJsonObjectWrapper`, which is a blu
 ```
 
 Note how `bFreeForAll` is not serialized since it has `SkipSerialization` applied.
+
+## Manually storing values
+
+We can also store data directly into a JSON object without it being stored in a UStruct before. Similar to how `JsonObject->SetObjectField` was used, we can use other functions to store booleans, numbers, strings, and arrays. See the documentation for [FJsonObject](https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/Json/FJsonObject) for a complete list of all the different functions to store data.
+
+In the below example, we create an `FJsonObjectWrapper` to store the ID of the HitInfo into a JSON format, which we will pass down in later function calls, to eventually be serialized similar to how we serialized the UStruct above.
+
+```
+int UGameTypeDataComponentBase::AddValidHit(const FHitInfo_DataAsset& Hit)
+{
+	FJsonObjectWrapper data;
+	data.JsonObject->SetNumberField("ID", Hit.HitIndex);
+	//additional code not shown
+}
+```
