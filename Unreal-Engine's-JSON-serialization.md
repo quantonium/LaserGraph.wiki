@@ -44,12 +44,12 @@ Below is a snippet of code showing how we serialize match data in The Laser Game
 ```
 FString UGameTypeDataComponentBase::GetMatchDataJSON()
 {
-	FJsonObjectWrapper root;
-	TSharedPtr<FJsonObject> match = FJsonObjectConverter::UStructToJsonObject<FMatchData>(matchData);
-	root.JsonObject->SetObjectField("MatchData", match);
-	FString ret;
-        root.JsonObjectToString(ret);
-        return ret;
+    FJsonObjectWrapper root;
+    TSharedPtr<FJsonObject> match = FJsonObjectConverter::UStructToJsonObject<FMatchData>(matchData);
+    root.JsonObject->SetObjectField("MatchData", match);
+    FString ret;
+    root.JsonObjectToString(ret);
+    return ret;
 }
 ```
 
