@@ -47,11 +47,13 @@ FString UGameTypeDataComponentBase::GetMatchDataJSON()
 	FJsonObjectWrapper root;
 	TSharedPtr<FJsonObject> match = FJsonObjectConverter::UStructToJsonObject<FMatchData>(matchData);
 	root.JsonObject->SetObjectField("MatchData", match);
-	return root.JsonString;
+	FString ret;
+        root.JsonObjectToString(ret);
+        return ret;
 }
 ```
 
-In the code snippet above, we create a root `FJsonObjectWrapper`, which is a blueprint-compatible wrapper containing the `FJsonObject` we store data to. We then convert the `matchData` struct into an `FJsonObject` struct with the `FJsonObjectConverter::UStructToJsonObject` function. Then, we store the JSON object into the root via `JsonObject->SetObjectField`, and return the JSON struct in string format. The output will look something like this (with formatting applied):
+In the code snippet above, we create a root `FJsonObjectWrapper`, which is a blueprint-compatible wrapper containing the `FJsonObject` we store data to. We then convert the `matchData` struct into an `FJsonObject` struct with the `FJsonObjectConverter::UStructToJsonObject` function. Then, we store the JSON object into the root via `JsonObject->SetObjectField`, and return the JSON struct in string format, using `root.JsonObjectToString` to convert to a string format. The output will look something like this (with formatting applied):
 
 ```
 {
