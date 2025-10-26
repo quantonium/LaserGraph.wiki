@@ -8,7 +8,7 @@ Unreal Engine supports `USTRUCT` serialization with the help of the `Json` and `
 
 ## `USTRUCT` serialization
 
-For information on `USTRUCT`s, see [here](https://dev.epicgames.com/documentation/en-us/unreal-engine/structs-in-unreal-engine). `USTRUCT` which are `BlueprintType` can be used in blueprints, and any existing struct visible in blueprints is already `BlueprintType`. For performing `USTRUCT` serialization in blueprints, see the JSON blueprint library documentation, linked above.
+For information on `USTRUCT`s, see [here](https://dev.epicgames.com/documentation/en-us/unreal-engine/structs-in-unreal-engine). `USTRUCT`s which are `BlueprintType` can be used in blueprints, and any existing struct visible in blueprints is already `BlueprintType`. For performing `USTRUCT` serialization in blueprints, see the JSON blueprint library documentation, linked above.
 
 ### UStruct structure
 
