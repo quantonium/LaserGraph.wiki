@@ -1,6 +1,6 @@
 In order to use the visualizations involved with the LaserGraph framework, you should first understand how Unreal Engine's JSON serialization works. This page assumes you have a basic understanding of Unreal Engine C++ (including UObject and UStruct) and modules. Please check the [official Unreal Engine resources](https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-cpp-quick-start) and search for additional online resources, if you are unsure of this area.
 
-Serialization can be achieved in UE blueprints with the [JSON Blueprint library](https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Plugins/JsonBlueprintUtilities/UJsonBlueprintFunctionLibrary) as well, and the examples shown below will work identical with this library's functions.
+Serialization can be achieved in UE blueprints with the [JSON Blueprint library](https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Plugins/JsonBlueprintUtilities/UJsonBlueprintFunctionLibrary) as well, and the examples shown below will work identical with the C++ library's functions.
 
 # Serialization in Unreal Engine
 
