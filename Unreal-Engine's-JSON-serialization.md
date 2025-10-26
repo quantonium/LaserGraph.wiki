@@ -8,13 +8,36 @@ Unreal Engine supports USTRUCT serialization with the help of the `Json` and `Js
 
 ## UStruct serialization
 
+For information on UStructs, see [here](https://dev.epicgames.com/documentation/en-us/unreal-engine/structs-in-unreal-engine). UStructs which are `BlueprintType` can be used in blueprints, and any existing struct visible in blueprints is already `BlueprintType`. For performing UStruct serialization in blueprints, see the JSON blueprint library documentation, linked above.
+
 ### UStruct structure
 
-### serialization
+In order for fields to be serialized in a UStruct, they must have the `UPROPERTY` macro applied to them, be public or protected, and must be a datatype which supports `UPROPERTY`. Generally, any other UStruct, as well as UObjects (by reference only), and primitive types like bool and int, should serialize without issue.
+
+Sometimes we may want to store data in a UStruct and not have it serialize. We can apply the `UPROPERTY` specifier `SkipSerialization` to achieve this.
+
+See the below example for a snippet of a UStruct which can be serialized. Note that there are some more advanced serialization techniques which are not covered in this documentation, so check other resources for information on how to add serialization support to objects otherwise not supported.
+
+```
+USTRUCT(BlueprintType)
+struct LASERTAG_API FMatchData
+{
+	GENERATED_BODY()
+
+    UPROPERTY()
+    FText GameTypeName = FText::FromString("Team Tag Match");
+
+    UPROPERTY(SkipSerialization)
+    bool bFreeForAll = false;
+
+    //additional fields not shown
+}
+```
+This example shows `GameTypeName` as a variable which will be serialized, and `bFreeForAll` which will not.
+
+### Serialization
 
 To serialize Ustructs, we can use functions included in `JsonObjectConverter.h` which should be able to be included after including the Json modules. For a complete list of the functions available with the JsonObjectConverter, click [here](https://dev.epicgames.com/documentation/en-us/unreal-engine/API/Runtime/JsonUtilities/FJsonObjectConverter).
-
-For information on UStructs, see [here](https://dev.epicgames.com/documentation/en-us/unreal-engine/structs-in-unreal-engine). UStructs which are `BlueprintType` can be used in blueprints, and any existing struct visible in blueprints is already `BlueprintType`. For performing UStruct serialization in blueprints, see the JSON blueprint library documentation, linked above.
 
 Below is a snippet of code showing how we serialize match data in The Laser Games, stored as a UStruct:
 
@@ -33,7 +56,11 @@ In the code snippet above, we create a root `FJsonObjectWrapper`, which is a blu
 ```
 {
     "MatchData": {
+        "GameTypeName": "Team Tag Match",
+
         //variables in the matchData object
     }
 }
 ```
+
+Note how `bFreeForAll` is not serialized since it has `SkipSerialization` applied.
