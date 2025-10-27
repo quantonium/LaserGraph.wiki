@@ -3,17 +3,17 @@ The Analytics Page currently contains:
 The hexgraph measures different aspects of a character's playstyle, and can be used to compare a single game to lifetime player behavior. 
 Playstyle is measured in six categories:
 
-# Trickshot
+### Trickshot
 How many times a player's shot bounces before it hits a target
-# Stealth
+### Stealth
 The average time a player spent "hidden" between shots
-# Speed
+### Speed
 How much a player moved between shots
-# RPM
+### RPM
 How frequently a character shot
-# Range
+### Range
 From how far away the player was accurate on average
-# Accuracy
+### Accuracy
 How accurate the player was
 
 ## 2. Hit Timeline
