@@ -6,6 +6,6 @@ This plugin is being developed as a component of a course project. Plugin develo
 
 ```
 Access: Public, under open source license
-Last modified: see https://github.com/quantonium/LaserVis/
+Last modified: see https://github.com/quantonium/LaserGraph/
 Contact: Andy Herbert, andy@quanotnium.net
 ```
