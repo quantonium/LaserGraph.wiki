@@ -23,8 +23,11 @@ The data format appears to be from an Unreal Engine-based laser tag game system.
 }
 ```
 
-### Hits Array
+### Hits
 
+Hits track info regarding a hit between a player and a Taggable.
+
+```
 {
   "hitComponent": string,           // Unreal Engine component path of the hit target
   "shotActor": string,              // Actor that fired the shot ("None" if not applicable)
@@ -74,12 +77,15 @@ The data format appears to be from an Unreal Engine-based laser tag game system.
     "index": number                 // State index of hit target (-1 for objects)
   },
   "hitIndex": number                // Sequential index of this hit in the match
+  "hitFriendlyName": string         // A user-viewable name for what was hit
+  "hitAbbreviation": string         // An abbreviation of what was hit
 }
+```
 
-EVENTS ARRAY STRUCTURE
-----------------------
-Game events track various match activities:
+### Events
+Game events track various match activities.
 
+```
 {
   "eventName": string,              // Type of event (see Event Types below)
   "matchState": {
@@ -93,60 +99,49 @@ Game events track various match activities:
   "data": object                    // Additional event data (usually empty)
 }
 
-EVENT TYPES
------------
+#### Event Types
+
 - "TeamChange": Player switched teams
   - dataKeys: ["PlayerID", "old", "new"]
-  - dataValues: [player_id, old_team, new_team]
+  - dataValues: [player ID, player's old team ID, player's new team ID]
 
 - "PlayerDataReset": Player statistics reset
   - dataKeys: ["PlayerID", "StatName"]
-  - dataValues: [player_id, stat_value]
+  - dataValues: [player ID, previous stat value]
 
 - "HitEvent": Hit was registered
   - dataKeys: ["ID"]
-  - dataValues: [hit_index]
+  - dataValues: [hit index]
 
 - "PlayerScore": Player's score changed
-  - dataKeys: ["PlayerID", "oldScore", "newScore"]
-  - dataValues: [player_id, old_score, new_score]
+  - dataKeys: ["PlayerID", "HitID", "oldScore", "newScore"]
+  - dataValues: [player ID, hit ID, previous score for player, new score for player]
 
 - "TeamPointsChange": Team score changed
-  - dataKeys: ["TeamID", "old", "new"]
-  - dataValues: [team_id, old_points, new_points]
+  - dataKeys: ["ID", "HitID", "old", "new"]
+  - dataValues: [team ID, hit ID, previous score for team, new score for team]
 
-TARGET TYPES
-------------
-Based on component paths, there are different target types:
-- "Sensor_Reflective_Big_DemoDay_C": Reflective sensors (500 base points)
-- "Sensor_Reflective_Big_DemoDay_NotReflective_C": Non-reflective sensors (600 base points)
-- "Sensor_Reflective_Big_C": Another reflective sensor type (500 base points)
+## Target Types
+Targets can be identified via a Hit's FriendlyName and Abbreviation.
 
-SCORING SYSTEM
---------------
-Final score calculation appears to be:
-finalScore = basePointValue * pointMultiplier * distanceMultiplier * distance
+## Determining a Player's Score
+The processor class (dataProcessor.js) has a function `getPointInfoForHit(hitIndex)`, which given a hit index, searches for events with a matching `HitID`, and returns an object containing the updated scores and deltas for any team and any player (mapped ID to score value) with a change in score from the hit. 
 
-Distance multiplier appears to reward longer shots (distance * ~0.01).
-Point multipliers can provide bonus scoring (2x for certain hits).
-Different sensor types have different base point values.
-
-COORDINATE SYSTEM
------------------
-The game uses a 3D coordinate system with X, Y, Z values.
-Coordinates appear to be in Unreal Engine units (centimeters).
-Normal vectors are unit vectors indicating surface orientation.
-
-GAME STATES
------------
+## Game States
+Note: game states in current sample data are bugged.
 - "PRE_MATCH": Before the match officially begins
-- "" (empty): During active gameplay
-- Other states may exist but are not present in this sample
+- "COUNTDOWN": Time between PRE_MATCH and INGAME
+- "INGAME": Normal gameplay
+- "POST_MATCH": after INGAME
+- Other states exist in the game. This documentation will be updated when states are properly recorded.
 
-NOTES
------
+## Notes
+### Unreal object references in data
 - All Unreal Engine paths follow the format: /Script/Package.Class'Path'
 - Player characters are referenced by their persistent level paths
+
+### Unreal HitInfo in data
 - Hit detection uses ray tracing from traceStart to traceEnd
+
+### Laser Games specifics
 - Physical materials affect hit behavior (reflective vs non-reflective)
-- The system tracks both the geometric hit location and the actual impact point
