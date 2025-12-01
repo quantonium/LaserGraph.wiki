@@ -98,6 +98,7 @@ Game events track various match activities.
   "dataValues": array,              // Array of corresponding data values
   "data": object                    // Additional event data (usually empty)
 }
+```
 
 #### Event Types
 
