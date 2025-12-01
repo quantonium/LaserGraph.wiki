@@ -125,8 +125,17 @@ Game events track various match activities.
 ## Target Types
 Targets can be identified via a Hit's FriendlyName and Abbreviation.
 
-## Determining a Player's Score
-The processor class (dataProcessor.js) has a function `getPointInfoForHit(hitIndex)`, which given a hit index, searches for events with a matching `HitID`, and returns an object containing the updated scores and deltas for any team and any player (mapped ID to score value) with a change in score from the hit. 
+## Determining a Player's Score, team, etc.
+The player score and team, as well as other stats, must be dynamically determined from a given time in the match.
+
+The LaserTagDataProcessor class (dataProcessor.js) has a function `getPointInfoForHit(hitIndex)`, which given a hit index, searches for events with a matching `HitID`, and returns an object containing the updated scores and deltas for any team and any player (mapped ID to score value) with a change in score from the hit.
+
+The LaserTagDataProcessor class similarly has a function `getPlayerTeam(playerID, endTime)` which given a playerID, will find the player's team ID up to endTime.
+
+For other dynamic data throughout a match, the general process is:
+* get a start and end time which you want to view the data in
+* filter match events to include only events within the start and end time, and further depending on what data you're interested in
+* read from the data's `data` field to get stuff like HitID, player ID, team ID.
 
 ## Game States
 Note: game states in current sample data are bugged.
