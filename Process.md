@@ -39,6 +39,8 @@ The initial version of the website was limited, as data collection was still bei
 
 The page itself was initially planned to be a grid layout, with "calculated metrics" on the bottom of the page containing numeric data. We tried different grid layouts, seeking something with the hit timeline at the top (like it is in the current form), at the center a list of score info (either the score progression currently, or a leaderboard like what's shown in the top-left, or a player vs player chart analysis of hits), and to the left, right, and bottom, secondary visuals such as pie charts or graphs. We ended up settling on the hit timeline along the top of the page, and an even 3x2 grid layout, which provides ample room to display plenty of information for visuals, and allows the option to scroll data if necessary. We also combined the metrics data shown at the bottom, into the player performance hexagon at the top right, as both displayed the same information.
 
+![Scrolling](https://raw.githubusercontent.com/quantonium/LaserGraph/master/wiki-assets/process/scrolling.PNG)
+
 One challenge with the visualizations, is scrolling, both from a technical and UX standpoint. Part of the reason the player metrics was moved was because when on the bottom of the page, on a standard 16:9 monitor it was easy to miss it. Additional changes were made to full-screen visualizations (described below), all with the goal of minimizing scrolling the user would have to do, and passively showing to the user (such as with visual clipping or the scrollbar being visible) that the region is scrollable with more data to view.
 
 
