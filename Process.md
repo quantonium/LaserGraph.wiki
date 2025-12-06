@@ -54,7 +54,7 @@ One visual in particular which we removed entirely, was a histogram in the full-
 
 As a final step before the course submission, a lot of the CSS and styling of the website was changed, in an effort to condense space, and conform to the dark theming of The Laser Games.
 
-## Future Work
+# Future Work
 
 LaserGraph is not complete. While the course assignment may be submitted, there is still work to do for developing the website for The Laser Games. Some tweaks include finishing the hit matrix, and adding a sixth visualization to fill the empty bottom-right grid spot, as well as implementing per-team and per-player filtering. Furthermore, we would like the page to support printing on paper, as a sort of easter egg to how real-life laser tag prints scorecards.
 
